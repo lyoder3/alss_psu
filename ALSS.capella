@@ -1116,9 +1116,10 @@
       </ownedEntityPkg>
     </ownedArchitectures>
     <ownedArchitectures xsi:type="org.polarsys.capella.core.data.ctx:SystemAnalysis"
-        id="ab6e540e-4b53-4f28-afe9-a3fdcdaf6e50" name="System Analysis">
+        id="ab6e540e-4b53-4f28-afe9-a3fdcdaf6e50" name="System Analysis" appliedPropertyValues="#df782c0a-c943-409e-b437-9f97a8e3d16c">
       <ownedExtensions xsi:type="CapellaRequirements:CapellaModule" id="b9437d19-0a36-4909-8e7f-ebb5d755c41f"
           ReqIFLongName="Requirements">
+        <ownedAttributes xsi:type="Requirements:StringValueAttribute" id="970e31a4-ca18-4724-8f32-d7fb3383feb5"/>
         <ownedRequirements xsi:type="Requirements:Requirement" id="5f9afcac-f3de-4ee9-8d71-28a407d4c40a"
             ReqIFLongName="The ALSS shall provide a habitable living and working environment for continuous occupancy by five personnel for a mission duration of up to three months."
             ReqIFName="LSF-1">
@@ -1178,19 +1179,6 @@
             ReqIFName="LSF-11">
           <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="bd3e8a12-d17c-4ebf-8df0-d365a2240ab3"
               source="#eeefa923-cbaa-40ab-8411-0c50ca51d75b" target="#aa57cb0e-1cef-4ae1-a181-3eec8be5336a"/>
-        </ownedRequirements>
-        <ownedRequirements xsi:type="Requirements:Requirement" id="e93fd2a3-4e5d-49d3-9e09-110c8c789570"
-            ReqIFLongName="The ALSS shall provide sufficient electrical power to support all life support, communication, monitoring, and support subsystems simultaneously. "
-            ReqIFName="PG-1">
-          <ownedAttributes xsi:type="Requirements:IntegerValueAttribute" id="19cc4ae1-1b29-4280-b973-ba2ca54d5232"/>
-          <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="9320c613-02a3-426d-9579-906ed538483d"
-              source="#e93fd2a3-4e5d-49d3-9e09-110c8c789570" target="#85a5043b-1b57-40a2-af7b-b00c1105150d"/>
-        </ownedRequirements>
-        <ownedRequirements xsi:type="Requirements:Requirement" id="8d4349f7-2aec-4633-b13f-ef6fad8ac029"
-            ReqIFLongName="The ALSS shall include power conditioning and surge protection. "
-            ReqIFName="PG-2">
-          <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="927dca6f-08b5-4735-bcb6-447bfa6d6f7e"
-              source="#8d4349f7-2aec-4633-b13f-ef6fad8ac029" target="#ab3bbb56-22da-436d-be53-2dc1c50f8df8"/>
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="9840156b-ea12-4c61-a801-5431a75a7528"
             ReqIFLongName="The ALSS shall provide enclosed storage for spare drill components."
@@ -1264,18 +1252,6 @@
           <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="b0b15288-c67c-479c-bd96-4c108054c2f4"
               source="#dffadcbf-f9fc-4333-b87b-291be6dad09f" target="#aa57cb0e-1cef-4ae1-a181-3eec8be5336a"/>
         </ownedRequirements>
-        <ownedRequirements xsi:type="Requirements:Requirement" id="ad5dad20-6ee6-48ff-bef7-0f3e80a66e19"
-            ReqIFLongName=" The ALSS shall generate at least 75% of its total mission‑average energy from renewable sources."
-            ReqIFName="PGP-1">
-          <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="e6dca056-9097-4dbc-9683-fc66fdddc22c"
-              source="#ad5dad20-6ee6-48ff-bef7-0f3e80a66e19" target="#eda8a46d-13e3-4e65-ad1d-16590ace366b"/>
-        </ownedRequirements>
-        <ownedRequirements xsi:type="Requirements:Requirement" id="1a5e8340-e038-4f86-b388-9883a45bdb4f"
-            ReqIFLongName="The ALSS shall tolerate input power fluctuations of ±10% without loss of function. "
-            ReqIFName="PGP-2">
-          <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="7c40e6b0-c7f0-41e8-b360-5693645f7ea9"
-              source="#1a5e8340-e038-4f86-b388-9883a45bdb4f" target="#85a5043b-1b57-40a2-af7b-b00c1105150d"/>
-        </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="bbd5434b-0737-4fe2-bbbe-31c10aa2ad69"
             ReqIFLongName="The ALSS shall provide heated maintenance space maintained at 20°C while in use."
             ReqIFName="DSP-1">
@@ -1302,16 +1278,139 @@
         </ownedRequirements>
         <ownedRequirements xsi:type="Requirements:Requirement" id="4d990f6b-ef97-4cc4-8508-11fcf6e79a1f"
             ReqIFLongName="The ALSS shall be transportable by 1 ski-equipped LC-130 or C-130 Hercules mission."
-            ReqIFName="ALSS-1">
+            ReqIFName="ALSS-1" ReqIFText="&lt;p>The ALSS shall be transportable by ski-equipped LC-130 or C-130 Hercules missions.&lt;/p>&#xA;">
           <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="3883e6de-a15e-4ef1-9465-cbfe1428086d"
               source="#4d990f6b-ef97-4cc4-8508-11fcf6e79a1f" target="#3d9589a3-9add-477d-b732-c7a5ddaa81ce"/>
         </ownedRequirements>
-        <ownedRequirements xsi:type="Requirements:Requirement" id="e2261026-23a7-4ea6-b6fa-7e9e2ad54c78"
-            ReqIFLongName="The ALSS shall generate X kilowatt-hours of electricity daily."
-            ReqIFName="PGP-3">
-          <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation" id="effd4c7d-41cc-4235-8f23-80c1bd24b49b"
-              source="#e2261026-23a7-4ea6-b6fa-7e9e2ad54c78" target="#85a5043b-1b57-40a2-af7b-b00c1105150d"/>
+        <ownedRequirements xsi:type="Requirements:Folder" id="85de6fbf-33ab-403a-8105-4b3e080421fe"
+            ReqIFLongName="Power Gen" ReqIFText="&lt;p>Power Gen Sub-System&lt;/p>&#xA;">
+          <ownedRequirements xsi:type="Requirements:Requirement" id="8e850de5-976d-4b3b-a465-6cdacc969326"
+              ReqIFLongName="The ALSS energy storage system shall be housed in a thermally regulated enclosure maintaining battery cell temperature between −20 °C and +40 °C during all operational modes. "
+              ReqIFName="PG-6" ReqIFText="&lt;p>The ALSS energy storage system shall be housed in a thermally regulated enclosure maintaining battery cell temperature between &amp;minus;20 &amp;deg;C and +40 &amp;deg;C during all operational modes.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="33775db9-5f59-4186-a90a-af33e08a69a2"
+              ReqIFLongName="The ALSS power subsystem shall continuously monitor and record voltage, current, state of charge, and operating temperature at each generation source, storage bank, and distribution bus at a minimum sample rate of 1 Hz."
+              ReqIFName="PG-18" ReqIFText="&lt;p>The ALSS power subsystem shall continuously monitor and record voltage, current, state of charge, and operating temperature at each generation source, storage bank, and distribution bus at a minimum sample rate of 1 Hz.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="e2261026-23a7-4ea6-b6fa-7e9e2ad54c78"
+              ReqIFLongName="The ALSS power subsystem shall provide a continuous minimum electrical power output of X kW to support all life-critical, science, and communication loads for a 5-person crew."
+              ReqIFName="PG-5" ReqIFText="&lt;p>The ALSS power subsystem shall provide a continuous minimum electrical power output of&amp;nbsp;48 kW to support all life-critical, science, and communication loads for a 5-person crew.&lt;/p>&#xA;">
+            <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation"
+                id="effd4c7d-41cc-4235-8f23-80c1bd24b49b" source="#e2261026-23a7-4ea6-b6fa-7e9e2ad54c78"
+                target="#85a5043b-1b57-40a2-af7b-b00c1105150d"/>
+          </ownedRequirements>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="83cd24e8-d195-43fe-9a25-8acf123d4344"
+              ReqIFLongName="The ALSS power subsystem shall supply dedicated power circuits to the ice core drilling and handling subsystem, the communications subsystem, and the life support subsystem, with each circuit individually isolatable without disrupting the others."
+              ReqIFName="PG-3" ReqIFText="&lt;p>The ALSS power subsystem shall supply dedicated power circuits to the ice core drilling and handling subsystem, the communications subsystem, and the life support subsystem, with each circuit individually isolatable without disrupting the others.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="ba9a06a5-3491-4571-8b56-e54cdae30257"
+              ReqIFLongName="The ALSS power subsystem shall implement a load priority scheme with at minimum three tiers: life-critical, mission-essential, and convenience, shedding lower-priority loads automatically when available power falls below defined thresholds."
+              ReqIFName="PG-16" ReqIFText="&lt;p>The ALSS power subsystem shall implement a load priority scheme with at minimum three tiers: life-critical, mission-essential, and convenience, shedding lower-priority loads automatically when available power falls below defined thresholds.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="5d1f1627-f50f-487c-86c1-31714c6a2ee4"
+              ReqIFLongName="The ALSS power subsystem shall not allow total facility power draw to exceed 95% of instantaneous available capacity under normal operating conditions, reserving 5% headroom for transient load spikes."
+              ReqIFName="PG-17" ReqIFText="&lt;p>The ALSS power subsystem shall not allow total facility power draw to exceed 95% of instantaneous available capacity under normal operating conditions, reserving 5% headroom for transient load spikes.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="3978c6e9-773c-48d9-acc9-e61b5edfc0a7"
+              ReqIFLongName="The ALSS backup power system shall support manual start and transfer by a single operator using personal protective equipment appropriate for −60 °C ambient conditions."
+              ReqIFName="PG-15" ReqIFText="&lt;p>The ALSS backup power system shall support manual start and transfer by a single operator using personal protective equipment appropriate for &amp;minus;60 &amp;deg;C ambient conditions.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="077ed9e1-18fb-4690-9ea5-9ae92fb8becc"
+              ReqIFLongName="The ALSS power subsystem shall generate primary power from a renewable energy source capable of operating in sustained winds up to 50 m/s and ambient temperatures as low as −60 °C."
+              ReqIFName="PG-4" ReqIFText="&lt;p>The ALSS power subsystem shall generate primary power from a renewable energy source capable of operating in sustained winds up to 50 m/s and ambient temperatures as low as &amp;minus;60 &amp;deg;C.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="33996d3b-44df-42ad-8ae1-0e6fed2072e8"
+              ReqIFLongName="Energy storage capacity" ReqIFName="PG-9" ReqIFText="&lt;p>The ALSS power subsystem shall include an energy storage system capable of supplying full&amp;nbsp;48 kW facility load for a minimum of&amp;nbsp;72 hours without input from primary generation source.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="33456bd3-f4d7-4050-b34a-0bb96b267e17"
+              ReqIFLongName="The ALSS power subsystem shall automatically switch to backup power within 5 seconds of detecting primary source failure, with no interruption to life-critical loads."
+              ReqIFName="PG-13" ReqIFText="&lt;p>The ALSS power subsystem shall automatically switch to backup power within 5 seconds of detecting primary source failure, with no interruption to life-critical loads.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="a25a6241-3ca3-46d3-ac5c-c7f3696e0287"
+              ReqIFLongName="Power contingency" ReqIFName="PG-14" ReqIFText="&lt;p>The ALSS power subsystem shall define a minimum set of life-critical loads &amp;mdash; including habitat heating, medical equipment, emergency communications, and potable water distribution &amp;mdash; that shall remain powered under all contingency conditions&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="39e0303a-1b2e-49fe-94fb-a0826c1bc774"
+              ReqIFLongName="The ALSS energy storage system shall retain no less than 80% of its rated capacity after 500 full charge–discharge cycles at −40 °C."
+              ReqIFName="PG-11" ReqIFText="&lt;p>The ALSS energy storage system shall retain no less than 80% of its rated capacity after 500 full charge&amp;ndash;discharge cycles at &amp;minus;40 &amp;deg;C.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="e5510b3c-a928-47d8-ad85-ba7d9f63ca92"
+              ReqIFLongName="Backup power source" ReqIFName="PG-12" ReqIFText="&lt;div class=&quot;req-id&quot;>The ALSS power subsystem shall provide a backup power source independent of the primary renewable generation system capable of sustaining all life-critical loads for a minimum of 7 days.&lt;/div>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="5f96919b-e693-4152-8fbe-c3324d0cfcbe"
+              ReqIFLongName="Min charge on energy storage" ReqIFName="PG-10" ReqIFText="&lt;p>The ALSS energy storage system shall maintain a state of charge no lower than 20% of rated capacity under all normal operating conditions, reserving capacity for emergency loads only below that threshold.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="1a5e8340-e038-4f86-b388-9883a45bdb4f"
+              ReqIFLongName="The ALSS shall tolerate input power fluctuations of ±10% without loss of function. "
+              ReqIFName="PG-8" ReqIFText="&lt;p>The ALSS shall tolerate input power fluctuations of &amp;plusmn;X% without loss of function.&lt;/p>&#xA;">
+            <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation"
+                id="7c40e6b0-c7f0-41e8-b360-5693645f7ea9" source="#1a5e8340-e038-4f86-b388-9883a45bdb4f"
+                target="#85a5043b-1b57-40a2-af7b-b00c1105150d"/>
+          </ownedRequirements>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="ad5dad20-6ee6-48ff-bef7-0f3e80a66e19"
+              ReqIFLongName="The ALSS shall generate at least 75% of its total mission‑average energy from renewable sources."
+              ReqIFName="PG-7" ReqIFText="&lt;p>The ALSS shall generate at least 75% of its total mission‑average energy from renewable sources.&lt;/p>&#xA;">
+            <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation"
+                id="e6dca056-9097-4dbc-9683-fc66fdddc22c" source="#ad5dad20-6ee6-48ff-bef7-0f3e80a66e19"
+                target="#eda8a46d-13e3-4e65-ad1d-16590ace366b"/>
+          </ownedRequirements>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="e93fd2a3-4e5d-49d3-9e09-110c8c789570"
+              ReqIFLongName="The ALSS shall provide sufficient electrical power to support all life support, communication, monitoring, and support subsystems simultaneously. "
+              ReqIFName="PG-1" ReqIFText="&lt;p>The ALSS shall provide sufficient electrical power to support all life support, communication, monitoring, and support subsystems simultaneously.&lt;/p>&#xA;">
+            <ownedAttributes xsi:type="Requirements:IntegerValueAttribute" id="19cc4ae1-1b29-4280-b973-ba2ca54d5232"/>
+            <ownedAttributes xsi:type="Requirements:IntegerValueAttribute" id="d2f73a78-03ce-48c0-b0f1-5806ff171cc0"/>
+            <ownedAttributes xsi:type="Requirements:IntegerValueAttribute" id="b7e59e32-1102-4644-b218-12bde4b3f028"/>
+            <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation"
+                id="9320c613-02a3-426d-9579-906ed538483d" source="#e93fd2a3-4e5d-49d3-9e09-110c8c789570"
+                target="#85a5043b-1b57-40a2-af7b-b00c1105150d"/>
+            <ownedRelations xsi:type="Requirements:InternalRelation" id="b60f7ad7-f8d1-4183-8302-31d7d3ea7475"
+                source="#e93fd2a3-4e5d-49d3-9e09-110c8c789570" target="#e2261026-23a7-4ea6-b6fa-7e9e2ad54c78"/>
+          </ownedRequirements>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="8d4349f7-2aec-4633-b13f-ef6fad8ac029"
+              ReqIFLongName="The ALSS shall include power conditioning and surge protection. "
+              ReqIFName="PG-2" ReqIFText="&lt;p>The ALSS shall include power conditioning and surge protection.&lt;/p>&#xA;">
+            <ownedRelations xsi:type="CapellaRequirements:CapellaIncomingRelation"
+                id="927dca6f-08b5-4735-bcb6-447bfa6d6f7e" source="#8d4349f7-2aec-4633-b13f-ef6fad8ac029"
+                target="#ab3bbb56-22da-436d-be53-2dc1c50f8df8"/>
+          </ownedRequirements>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="da6fc450-a9c1-4983-85b6-a1ff901190b6"
+              ReqIFLongName="The ALSS power subsystem shall continuously monitor and record voltage, current, state of charge, and operating temperature at each generation source, storage bank, and distribution bus at a minimum sample rate of 1 Hz."
+              ReqIFName="PG-19" ReqIFText="&lt;p>The ALSS power subsystem shall continuously monitor and record voltage, current, state of charge, and operating temperature at each generation source, storage bank, and distribution bus at a minimum sample rate of 1 Hz.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="e013d173-6c22-4907-9913-52c68ebf723f"
+              ReqIFLongName="The ALSS power subsystem shall detect and alert the crew within 10 seconds of any out-of-tolerance condition on a monitored parameter, including over-voltage, under-voltage, over-temperature, and ground fault."
+              ReqIFName="PG-20" ReqIFText="&lt;div class=&quot;req-id&quot;>The ALSS power subsystem shall detect and alert the crew within 10 seconds of any out-of-tolerance condition on a monitored parameter, including over-voltage, under-voltage, over-temperature, and ground fault.&lt;/div>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="0bef95b5-edc1-4b53-9c4c-9aa325032f39"
+              ReqIFLongName="The ALSS power subsystem shall log all fault events with timestamp and parameter values to non-volatile storage and transmit a summary to the U.S.-based laboratory at the next available communication window."
+              ReqIFName="PG-21" ReqIFText="&lt;p>The ALSS power subsystem shall log all fault events with timestamp and parameter values to non-volatile storage and transmit a summary to the U.S.-based laboratory at the next available communication window.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="be38587c-08d1-422e-bb61-9196aa31e4b2"
+              ReqIFLongName="The ALSS power subsystem shall provide a local crew interface displaying real-time power generation status, storage state of charge, active load tier, and any active faults, readable without tools or specialized training."
+              ReqIFName="PG-22" ReqIFText="&lt;div class=&quot;req-id&quot;>The ALSS power subsystem shall provide a local crew interface displaying real-time power generation status, storage state of charge, active load tier, and any active faults, readable without tools or specialized training.&lt;/div>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="e30f4ae3-42c1-4c35-99ab-383b233dd938"
+              ReqIFLongName="The ALSS power subsystem shall be serviceable by crew members with technician-level training using only the tools and spares carried on-site, without requiring external specialist support for any maintenance task classified as scheduled or corrective."
+              ReqIFName="PG-23" ReqIFText="&lt;p>The ALSS power subsystem shall be serviceable by crew members with technician-level training using only the tools and spares carried on-site, without requiring external specialist support for any maintenance task classified as scheduled or corrective.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="751f2c64-690e-49c6-8172-c6e0df65db18"
+              ReqIFLongName="All field-replaceable units in the ALSS power subsystem shall be exchangeable by a single operator wearing Arctic cold-weather gloves within 30 minutes."
+              ReqIFName="PG-24" ReqIFText="&lt;p>All field-replaceable units in the ALSS power subsystem shall be exchangeable by a single operator wearing Arctic cold-weather gloves within 30 minutes.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="21707a26-56f7-40a2-8e7e-9866d1b16ada"
+              ReqIFLongName="The ALSS power subsystem shall permit routine inspection and servicing of the primary generation source while the backup power system is actively supplying facility loads, with no interruption to life-critical loads. "
+              ReqIFName="PG-25" ReqIFText="&lt;p>The ALSS power subsystem shall permit routine inspection and servicing of the primary generation source while the backup power system is actively supplying facility loads, with no interruption to life-critical loads.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="06b6a23d-303f-49a8-8b35-395671987384"
+              ReqIFLongName="The ALSS power subsystem shall be designed such that all scheduled maintenance actions with an interval of 90 days or less are classified as field-level maintenance, requiring no specialist engineering support, no calibration equipment not carried on-site, and no tools beyond a defined on-site tool kit. "
+              ReqIFName="PG-26" ReqIFText="&lt;p>The ALSS power subsystem shall be designed such that all scheduled maintenance actions with an interval of 90 days or less are classified as field-level maintenance, requiring no specialist engineering support, no calibration equipment not carried on-site, and no tools beyond a defined on-site tool kit.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="9642e433-d8a6-4dbd-b2f2-67d23e5f0e8c"
+              ReqIFLongName="The ALSS power subsystem shall have a scheduled maintenance interval of no less than 90 days for any maintenance action that requires partial or full disassembly of a non-field-replaceable unit, such that no such action falls within a single 90-day mission window."
+              ReqIFName="PG-27" ReqIFText="&lt;p>The ALSS power subsystem shall have a scheduled maintenance interval of no less than 90 days for any maintenance action that requires partial or full disassembly of a non-field-replaceable unit, such that no such action falls within a single 90-day mission window.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="5ff89c2f-189d-46e9-acf4-3434e306eb48"
+              ReqIFLongName="The ALSS power subsystem design documentation shall define and maintain a Field-Replaceable Unit (FRU) list identifying every component subject to scheduled or on-condition replacement within a 90-day mission window. The FRU list shall specify, for each item: replacement interval or condition trigger, required tools, estimated task duration, and quantity of spares to be carried on-site. "
+              ReqIFName="PG-28" ReqIFText="&lt;p>The ALSS power subsystem design documentation shall define and maintain a Field-Replaceable Unit (FRU) list identifying every component subject to scheduled or on-condition replacement within a 90-day mission window. The FRU list shall specify, for each item: replacement interval or condition trigger, required tools, estimated task duration, and quantity of spares to be carried on-site.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="b3f5db85-8d23-40cc-962d-acbc8be3bff5"
+              ReqIFLongName="All FRUs in the ALSS power subsystem shall be replaceable by a single operator wearing Arctic cold-weather PPE (insulated gloves, balaclava, extreme cold weather outer layer) in an ambient temperature of −40 °C or warmer, within a maximum task time of 45 minutes per FRU. "
+              ReqIFName="PG-29" ReqIFText="&lt;p>All FRUs in the ALSS power subsystem shall be replaceable by a single operator wearing Arctic cold-weather PPE (insulated gloves, balaclava, extreme cold weather outer layer) in an ambient temperature of &amp;minus;40 &amp;deg;C or warmer, within a maximum task time of 45 minutes per FRU.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="f3fbdd2d-c303-4e02-9127-68f7f6563616"
+              ReqIFLongName="All FRU interfaces in the ALSS power subsystem shall use tool-compatible fastener types limited to a single fastener standard (metric or imperial), with no more than two fastener sizes per FRU, to minimize on-site tooling requirements."
+              ReqIFName="PG-30" ReqIFText="&lt;div class=&quot;req-id&quot;>All FRU interfaces in the ALSS power subsystem shall use tool-compatible fastener types limited to a single fastener standard (metric or imperial), with no more than two fastener sizes per FRU, to minimize on-site tooling requirements.&lt;/div>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="29d38467-6719-4beb-9dfc-24418813b85e"
+              ReqIFLongName="FRUs in the ALSS power subsystem shall be designed to prevent incorrect installation (e.g. via keyed connectors, asymmetric mounts, or physical interference features) such that a correctly installed FRU does not require post-installation electrical verification beyond visual inspection and a single continuity check."
+              ReqIFName="PG-31" ReqIFText="&lt;div class=&quot;req-id&quot;>FRUs in the ALSS power subsystem shall be designed to prevent incorrect installation (e.g. via keyed connectors, asymmetric mounts, or physical interference features) such that a correctly installed FRU does not require post-installation electrical verification beyond visual inspection and a single continuity check.&lt;/div>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="a4abb02d-e75a-4093-90cf-1e7fbc631111"
+              ReqIFLongName="All field-level maintenance procedures for the ALSS power subsystem shall be documented in step-by-step format, executable by a crew member with technician-level electrical training and no prior familiarity with the specific equipment, using only on-site documentation without external network access."
+              ReqIFName="PG-32" ReqIFText="&lt;div class=&quot;req-id&quot;>All field-level maintenance procedures for the ALSS power subsystem shall be documented in step-by-step format, executable by a crew member with technician-level electrical training and no prior familiarity with the specific equipment, using only on-site documentation without external network access.&lt;/div>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="bdfa5bdf-8d05-4cb8-98e8-2d44b1d0282a"
+              ReqIFLongName="The ALSS power subsystem shall permit all scheduled maintenance actions to be performed while the facility remains powered by the backup or storage system, with no requirement to take the entire power subsystem offline simultaneously."
+              ReqIFName="PG-33" ReqIFText="&lt;p>The ALSS power subsystem shall permit all scheduled maintenance actions to be performed while the facility remains powered by the backup or storage system, with no requirement to take the entire power subsystem offline simultaneously.&lt;/p>&#xA;"/>
+          <ownedRequirements xsi:type="Requirements:Requirement" id="4dd694cd-1d0e-4a51-bf60-f011eb9d49d9"
+              ReqIFLongName="The ALSS power subsystem shall log the date, duration, and outcome of each maintenance action performed in the field to non-volatile on-site storage, and transmit a maintenance record summary to the U.S.-based laboratory at the next available communication window."
+              ReqIFName="PG-34" ReqIFText="&lt;p>The ALSS power subsystem shall log the date, duration, and outcome of each maintenance action performed in the field to non-volatile on-site storage, and transmit a maintenance record summary to the U.S.-based laboratory at the next available communication window.&lt;/p>&#xA;"/>
         </ownedRequirements>
+        <ownedRequirements xsi:type="Requirements:Requirement" id="8a15c5b8-574d-488d-a20e-33ae948ff691"
+            ReqIFLongName="The ALSS shall be able to be decomposed to ship on 463L Master Pallets."
+            ReqIFName="ALSS-2" ReqIFText="&lt;p>The ALSS shall be&amp;nbsp;able to&amp;nbsp;be decomposed to ship&amp;nbsp;on 463L Master Pallets.&lt;/p>&#xA;"/>
       </ownedExtensions>
       <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
           id="b1fb712b-5c1a-4874-bada-5027b9ef235b" name="System Functions">
@@ -8001,6 +8100,9 @@
             kind="FLOW"/>
         <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
             id="4264bd13-5414-4cb3-b432-fb1ac8ba6fc0" name="ALSS">
+          <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+              id="6bd53739-9b43-4bed-bea2-a558972a09a4" source="#4264bd13-5414-4cb3-b432-fb1ac8ba6fc0"
+              target="#4d990f6b-ef97-4cc4-8508-11fcf6e79a1f"/>
           <ownedTraces xsi:type="org.polarsys.capella.core.data.capellacommon:TransfoLink"
               id="405439be-2ca6-4b03-9861-123b6fd966e5" targetElement="#7536857e-0d8b-4756-95ff-e6cd8cc0198c"
               sourceElement="#5d01df2e-b3ce-4bed-a723-d3d4f66468b8"/>
@@ -8416,7 +8518,18 @@
             </ownedLogicalComponents>
           </ownedLogicalComponents>
           <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-              id="830ee925-52cf-438a-804b-14405d5fb102" name="Power Generation Sub-System">
+              id="830ee925-52cf-438a-804b-14405d5fb102" name="Power Generation Sub-System"
+              appliedPropertyValues="#d5a1038d-40c2-4677-8c43-4dda0615db11 #9c2cc7ce-2e5d-459f-9309-594caf99c8f7 #fcb46afd-96e8-4fc3-b02a-79f3c0588815 #a88f00df-e4b6-4ae3-ad11-900e81d34010 #73ac7c7c-8a8a-4d17-896e-3c9d4717cf9c"
+              appliedPropertyValueGroups="#dc610227-9fb9-4211-a147-8a6e5dc3cbb0">
+            <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:IntegerPropertyValue"
+                id="df782c0a-c943-409e-b437-9f97a8e3d16c" name="Max Continuous Power Generation"
+                summary="Units: kW" value="20">
+              <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+                  id="8d24c22e-4db5-4331-8868-baf5a8d7fe2d" source="#df782c0a-c943-409e-b437-9f97a8e3d16c"
+                  target="#e2261026-23a7-4ea6-b6fa-7e9e2ad54c78"/>
+            </ownedPropertyValues>
+            <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:IntegerPropertyValue"
+                id="73ac7c7c-8a8a-4d17-896e-3c9d4717cf9c" name="IntegerPropertyValue 4"/>
             <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
                 id="ef064784-1826-444f-9df0-762622053c71" name="Backup generator sensors and controller"
                 source="#9ff8a818-0263-4c1a-b6d7-e19a691842ff" target="#870c7707-3b47-4fd4-b6a3-9628d01b719e"
@@ -8456,7 +8569,22 @@
             <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="9e17de5e-b965-4eae-b068-f6c2dc0f9a68"
                 name="Backup Generator" abstractType="#c0be33ca-5edf-4f04-86ec-7db27e25b48a"/>
             <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
-                id="381bd463-9638-41c5-a8dd-241bbbb6eb58" name="Primary generator">
+                id="381bd463-9638-41c5-a8dd-241bbbb6eb58" name="Primary generator"
+                appliedPropertyValueGroups="#3eacf498-a019-4aae-9739-2061a41b43da">
+              <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                  id="3eacf498-a019-4aae-9739-2061a41b43da" name="Primary generator environmental conditions">
+                <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:IntegerPropertyValue"
+                    id="d5a1038d-40c2-4677-8c43-4dda0615db11" name="Max Wind Loads"
+                    summary="Units: m/s; Equipment shall handle sustained wind loads up to this speed"
+                    value="50">
+                  <ownedExtensions xsi:type="CapellaRequirements:CapellaOutgoingRelation"
+                      id="a33c9d8d-8f55-4812-9a94-cf13f76acd97" source="#d5a1038d-40c2-4677-8c43-4dda0615db11"
+                      target="#077ed9e1-18fb-4690-9ea5-9ae92fb8becc"/>
+                </ownedPropertyValues>
+                <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:IntegerPropertyValue"
+                    id="9c2cc7ce-2e5d-459f-9309-594caf99c8f7" name="Min Ambient Temperature"
+                    summary="Units: C" value="-60"/>
+              </ownedPropertyValueGroups>
               <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                   id="fdd66c4c-22a8-468b-9fea-f26ac35f7e91" targetElement="#4d64cd8e-ff4f-45af-9983-0ab438b3c40d"
                   sourceElement="#381bd463-9638-41c5-a8dd-241bbbb6eb58"/>
@@ -8579,6 +8707,18 @@
             </ownedLogicalComponents>
             <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
                 id="13fd475c-f9a8-4f06-a977-99fff35b8e5c" name="Power Distribution Equipment">
+              <ownedPropertyValueGroups xsi:type="org.polarsys.capella.core.data.capellacore:PropertyValueGroup"
+                  id="dc610227-9fb9-4211-a147-8a6e5dc3cbb0" name="Voltages" summary="Group encompassing voltage levels output by power gen equipment">
+                <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:IntegerPropertyValue"
+                    id="a88f00df-e4b6-4ae3-ad11-900e81d34010" name="D/C Voltage Output"
+                    summary="Units: V" value="48"/>
+                <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:IntegerPropertyValue"
+                    id="fcb46afd-96e8-4fc3-b02a-79f3c0588815" name="A/C Voltage Output"
+                    summary="Units: VAC" value="240"/>
+                <ownedPropertyValues xsi:type="org.polarsys.capella.core.data.capellacore:IntegerPropertyValue"
+                    id="26f27b2b-7605-481f-a33b-22a6c4634c31" name="A/C Frequency"
+                    summary="Units: Hz" value="60"/>
+              </ownedPropertyValueGroups>
               <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                   id="0e39f993-c92f-4dd5-8231-fe4c46654d1a" targetElement="#79c672ad-3d8b-4734-979c-ccbd7cd3135f"
                   sourceElement="#13fd475c-f9a8-4f06-a977-99fff35b8e5c"/>
