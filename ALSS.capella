@@ -5333,13 +5333,115 @@
                 sourceElement="#d2cca0bc-5f87-4718-a830-47cda250b692"/>
           </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="a4d17168-3082-4c70-8e5e-7b39de46d696" name="Monitor power generation status"/>
+              id="a4d17168-3082-4c70-8e5e-7b39de46d696" name="Monitor power generation status">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="337c1045-ddf6-4b3d-824e-2bfad8b25ada" involved="#15857459-be5f-4867-88f9-f9ee827a22cd"
+                source="#caf8d8cc-e996-4fac-88c3-be0a5cd1b636" target="#27620c1e-b0be-4656-8780-ca35e435f8f5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="27620c1e-b0be-4656-8780-ca35e435f8f5" involved="#e4eb45c1-bccf-421c-86f2-02db0416e2b3"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="caf8d8cc-e996-4fac-88c3-be0a5cd1b636" involved="#b809c03d-e610-4db8-a8e5-62580903949d"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="5e6e1927-4e5d-411b-9a24-88356d7a8624" involved="#ec29837d-7b3d-4c05-b4d3-2df09b5080a7"
+                source="#99a15f85-8923-4342-8aad-e6734a519584" target="#27620c1e-b0be-4656-8780-ca35e435f8f5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="99a15f85-8923-4342-8aad-e6734a519584" involved="#e426ab86-d5e8-448e-af15-275e883bce97"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="cf9cb387-e059-4fa0-9533-0be0d835aeec" involved="#eb15fd26-936d-49b3-ba8b-8b36df3387c7"
+                source="#82cc434d-eaf0-4a69-90ae-72ee1d0e8067" target="#27620c1e-b0be-4656-8780-ca35e435f8f5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="82cc434d-eaf0-4a69-90ae-72ee1d0e8067" involved="#5bf0abc0-ebe8-4e1e-a454-529bad38790a"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="d8026d97-d3d9-4bcb-aed8-7290900598ef" involved="#38f608ce-9e95-423d-b39f-bc5df52362e0"
+                source="#0261490a-eae8-4383-9694-e4b4f4940fad" target="#27620c1e-b0be-4656-8780-ca35e435f8f5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="0261490a-eae8-4383-9694-e4b4f4940fad" involved="#4d64cd8e-ff4f-45af-9983-0ab438b3c40d"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="a692fd1d-aa01-4157-80af-e6dba3ab394e" involved="#12e77e10-b753-41fa-826b-86000c213af4"
+                source="#a80f2499-e1ae-46f8-999f-4e76d66a7415" target="#27620c1e-b0be-4656-8780-ca35e435f8f5"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="a80f2499-e1ae-46f8-999f-4e76d66a7415" involved="#79c672ad-3d8b-4734-979c-ccbd7cd3135f"/>
+            <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
+                id="4f9d565a-3ee0-4b60-b7f8-0681a2eeb775" targetElement="#49d60b7e-242a-480c-b203-70848e5d5638"
+                sourceElement="#a4d17168-3082-4c70-8e5e-7b39de46d696"/>
+          </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="79896e7e-218e-4988-a95a-e4389d373e8a" name="Service and maintain power generation equipment"/>
+              id="79896e7e-218e-4988-a95a-e4389d373e8a" name="Service and maintain power generation equipment">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="c19a0a34-2f72-474d-af5b-6bfb070526a7" involved="#1868adf0-4e3d-42e9-9373-427d2f47094e"
+                source="#665f8db5-8ec0-421c-bb61-8944eb37ef6c" target="#aa5062a9-1e9c-42e3-aa86-b9b9771e7039"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="aa5062a9-1e9c-42e3-aa86-b9b9771e7039" involved="#71fce914-9657-4ea4-80e7-daff611a0097"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="665f8db5-8ec0-421c-bb61-8944eb37ef6c" involved="#ebedbfae-10bf-414c-a41e-845e2c9b0d00"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="cd116b96-f5d0-4d33-90a0-8f0ca2204e19" involved="#c29da57d-5e65-4248-950d-228f626529a7"
+                source="#aa5062a9-1e9c-42e3-aa86-b9b9771e7039" target="#a421a256-42e7-49a2-8d8d-c55c0a17f1ab"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="a421a256-42e7-49a2-8d8d-c55c0a17f1ab" involved="#bfbd901b-d896-463d-9151-c8537a20b615"/>
+            <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
+                id="2eb0cce9-25d5-4795-b44d-9eaa58e012a2" targetElement="#94c83598-6279-4b97-8693-be9ecd5e107a"
+                sourceElement="#79896e7e-218e-4988-a95a-e4389d373e8a"/>
+          </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="38d5fb37-288d-4847-9739-102f5e8ffc44" name="Provide power"/>
+              id="38d5fb37-288d-4847-9739-102f5e8ffc44" name="Provide power">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="ba3c7c28-983a-4f32-b041-260ed81f4d74" involved="#bcc09a7a-a690-4775-be48-2a84e71b4b5a"
+                source="#a3b6bbd9-cfee-490f-a277-b3fe8419289d" target="#890d96c9-b2f0-4435-b0eb-f46ba3735a23"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="b5636e92-f464-4f5e-975c-d8ac5e45983e" involved="#4d64cd8e-ff4f-45af-9983-0ab438b3c40d"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="a3b6bbd9-cfee-490f-a277-b3fe8419289d" involved="#ed246559-fc2f-4e04-b1bd-648e9792c823"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="54fb5e34-4d12-4bc3-94a7-759ac36b0168" involved="#5a3f1e11-8aca-4ecc-a155-92dab3d14502"
+                source="#ba49ff2a-d282-461f-a5dd-481b438519b4" target="#f758377e-b450-416e-a40f-64e2b4e52c2a"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="c2a41017-d1b6-4559-93f3-53e6a0671486" involved="#5bf0abc0-ebe8-4e1e-a454-529bad38790a"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="ba49ff2a-d282-461f-a5dd-481b438519b4" involved="#a4ecb75a-7175-4d83-b45f-3f9ae3b9e112"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="1ae5b7de-6abb-402b-a44e-40feeb4af1f9" involved="#da7ce2ce-15d6-4bb9-8a24-ee9b0843194e"
+                source="#c2a41017-d1b6-4559-93f3-53e6a0671486" target="#13a5884b-5285-4358-8865-9b38cd9b4d23"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="13a5884b-5285-4358-8865-9b38cd9b4d23" involved="#79c672ad-3d8b-4734-979c-ccbd7cd3135f"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="70cb8c04-be83-4d3b-bef9-a505a60eb1ce" involved="#0143714e-9457-476c-a27d-29a4f787b979"
+                source="#b5636e92-f464-4f5e-975c-d8ac5e45983e" target="#13a5884b-5285-4358-8865-9b38cd9b4d23"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="890d96c9-b2f0-4435-b0eb-f46ba3735a23" involved="#413a9580-a814-4f49-9ad7-7eab4933f9fc"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="a0c04424-2004-4871-a99f-af551428c3b2" involved="#78077da4-5fd1-4f67-97f1-0eb83101241c"
+                source="#890d96c9-b2f0-4435-b0eb-f46ba3735a23" target="#b5636e92-f464-4f5e-975c-d8ac5e45983e"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="f758377e-b450-416e-a40f-64e2b4e52c2a" involved="#66b593e3-ce5f-49f1-87ad-bd966a0fbe0b"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="d2c90fe3-9109-4fc0-9e99-1204af3e3612" involved="#5bdc9506-6243-47aa-b335-4d01def3d984"
+                source="#f758377e-b450-416e-a40f-64e2b4e52c2a" target="#c2a41017-d1b6-4559-93f3-53e6a0671486"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="5402baa3-f781-4b9d-9957-890c9104661c" involved="#60961707-748b-43e9-8b3c-a5b73a8b46b7"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="9dc520f4-4767-4963-8ee0-4e0ec1325ab0" involved="#ea5bda1b-0c85-4d9f-a57c-9d90323dada6"
+                source="#f758377e-b450-416e-a40f-64e2b4e52c2a" target="#5402baa3-f781-4b9d-9957-890c9104661c"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="e88dfe5f-718d-44c1-a611-7b4f2f6e791b" involved="#d473474e-34df-4219-8dcd-61dfe1ec3a47"
+                source="#5402baa3-f781-4b9d-9957-890c9104661c" target="#13a5884b-5285-4358-8865-9b38cd9b4d23"/>
+            <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
+                id="ba9e4d70-5e18-44a1-9660-532495901be0" targetElement="#85a5043b-1b57-40a2-af7b-b00c1105150d"
+                sourceElement="#38d5fb37-288d-4847-9739-102f5e8ffc44"/>
+          </ownedFunctionalChains>
           <ownedFunctionalChains xsi:type="org.polarsys.capella.core.data.fa:FunctionalChain"
-              id="119a0364-5be4-4c04-9cab-7e7ae4c10e83" name="Store power"/>
+              id="119a0364-5be4-4c04-9cab-7e7ae4c10e83" name="Store power">
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="c69c8868-e51d-48b4-88ee-11b307b7ee82" involved="#e426ab86-d5e8-448e-af15-275e883bce97"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementLink"
+                id="c6a32d9c-c7ec-484b-97c8-60d870b0fd54" involved="#5c0d61a6-9a3a-4f3b-b0de-f5081dee5e16"
+                source="#12123cd0-ee3d-4e63-8e1b-62d516b3243d" target="#c69c8868-e51d-48b4-88ee-11b307b7ee82"/>
+            <ownedFunctionalChainInvolvements xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainInvolvementFunction"
+                id="12123cd0-ee3d-4e63-8e1b-62d516b3243d" involved="#4d64cd8e-ff4f-45af-9983-0ab438b3c40d"/>
+            <ownedFunctionalChainRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalChainRealization"
+                id="3b2c12b6-46c0-443e-9411-20d18a629ee5" targetElement="#6f16a62e-3d07-45c3-b647-88455fa273b2"
+                sourceElement="#119a0364-5be4-4c04-9cab-7e7ae4c10e83"/>
+          </ownedFunctionalChains>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="d6aa7c1a-45d6-4784-a25a-fcaa45ac5e87" name="Monitor power generation system status">
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
@@ -6866,7 +6968,10 @@
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="a39c6f1f-a5e7-4654-843c-6d221c36a35a" name="outSend status"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
-                id="40b55687-32c6-46a3-acf5-dfbfa6406929" name="outSupplement backup"/>
+                id="9323f525-b4db-4f1d-91e5-8f2dfba348eb" name="FOP 3"/>
+            <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+                id="4b62356a-1d8f-407c-be20-9e71eb266462" targetElement="#8b2a9763-d696-4f8f-bafb-c39b90c6403d"
+                sourceElement="#e426ab86-d5e8-448e-af15-275e883bce97"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="79c672ad-3d8b-4734-979c-ccbd7cd3135f" name="Condition power">
@@ -6884,6 +6989,54 @@
                 id="b178009b-0d3d-48e9-b57d-ea70a7c75b75" name="outConnect to Power"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="c970123f-1160-4d00-80f0-8ef06494e836" name="outSend Power"/>
+            <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+                id="9167f332-8b06-4882-be2d-c3f14127a6ed" targetElement="#ab3bbb56-22da-436d-be53-2dc1c50f8df8"
+                sourceElement="#79c672ad-3d8b-4734-979c-ccbd7cd3135f"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="9204882d-5152-4f0f-acb6-04b32587aec8" name="Maintain temperature and conditions for samples and equipment">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="445a92cb-441f-4d32-b960-5625f2974fa2" name="inSend power"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="eb3ef6e1-479e-4e62-9442-2b3046695930" name="Allocate Power to Crucial Functions">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="e8b78104-0eac-4817-8f1d-262d9a22a5cb" name="inSend Power"/>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="8ec08b0f-be20-42b3-9099-c6131af77dad" name="outSend Power"/>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="ea40cb7e-a905-4920-8519-29ac7f98af23" name="outSend Power"/>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="f77cd5a0-fa3a-40c4-911b-d989e39d31fa" name="outSend Power"/>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="5a1e9e67-35a0-44c2-8262-960b02aada82" name="outSend Power"/>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="c430c8e7-edcf-40c7-87e1-986ffd27848a" name="outSend Power"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="f2c1dc4d-ab1f-4109-8c56-8b192bcc1b11" name="Recycle Dirty Water into Potable Water">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="5400a7bb-ae71-4b0e-9e2a-f113f43be3c8" name="inSend Power"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="2adf0894-a6a3-416c-bb62-37c0b4fbcee2" name="Dispose of Waste">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="7cf98acc-1818-4d9b-a5aa-33daa25eb1af" name="inSend Power"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="5b914cbe-d7ed-4970-b028-ec18aa96b15a" name="Provide Medical Support">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="5fd80d61-e576-432d-879e-28ee237cfbc7" name="inSend Power"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="9ff13656-76fb-49d3-bae3-73d90e615d7b" name="Regulate Facility Climate">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="991a6838-ef46-40c1-b300-1f8482e83351" name="inSend Power"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="084ca2a9-58b5-4656-bdf0-8ba61eef9f3f" name="Distribute Water">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="df86d47e-065b-4908-ad9e-8ebe0e1cc20e" name="inSend Power"/>
           </ownedFunctions>
           <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
               id="413a9580-a814-4f49-9ad7-7eab4933f9fc" name="Start primary power">
@@ -6898,6 +7051,21 @@
                 id="d3d778ae-4e3b-4275-8913-78de3a665323" name="inCutover to backup"/>
             <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
                 id="52dae687-9051-4380-b164-5ac7e3df3bc5" name="FOP 1"/>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="e45c9596-6fcc-469b-bd79-eca136bc7913" name="FOP 2"/>
+          </ownedFunctions>
+          <ownedFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+              id="60961707-748b-43e9-8b3c-a5b73a8b46b7" name="Provide stored backup energy">
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="bc2a9cf9-6330-4af4-a42d-bc60454ac683" name="FIP 1"/>
+            <inputs xsi:type="org.polarsys.capella.core.data.fa:FunctionInputPort"
+                id="9f6220fb-22c9-4054-9686-f06f90d73121" name="FIP 2"/>
+            <outputs xsi:type="org.polarsys.capella.core.data.fa:FunctionOutputPort"
+                id="40b55687-32c6-46a3-acf5-dfbfa6406929" name="outSupplement backup">
+              <ownedPortRealizations xsi:type="org.polarsys.capella.core.data.information:PortRealization"
+                  id="95172e41-df85-4d2d-9593-68ccce053fbd" targetElement="#a5414083-96b9-4bb2-bf17-971116bbbddc"
+                  sourceElement="#40b55687-32c6-46a3-acf5-dfbfa6406929"/>
+            </outputs>
           </ownedFunctions>
           <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
               id="ff4d41e6-af1a-4c6a-bd67-903e6942b24a" targetElement="#3384dd3f-d8df-49ac-b693-93c8dc7d47ac"
@@ -7409,16 +7577,79 @@
               source="#18af2de5-df99-4af9-8eea-7f9421969e0c"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="38f608ce-9e95-423d-b39f-bc5df52362e0" name="Send status" target="#9ac06e9d-6a5f-4bfb-a53d-a85e2657e8d4"
-              source="#180c391b-e051-4488-8db2-098b89699ebb"/>
+              source="#180c391b-e051-4488-8db2-098b89699ebb">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="1bbccff5-6eea-4421-8e22-bf70d4e2e34b" targetElement="#4810795f-1087-4cf8-bb0e-6f36e6af69ce"
+                sourceElement="#38f608ce-9e95-423d-b39f-bc5df52362e0"/>
+          </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="eb15fd26-936d-49b3-ba8b-8b36df3387c7" name="Send status" target="#2e8ab49a-0020-4163-9933-c8d3d0d98fa7"
-              source="#e827d456-afd5-41f2-9f1f-cbce3a83cabb"/>
+              source="#e827d456-afd5-41f2-9f1f-cbce3a83cabb">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="59dab363-a8f5-40a0-97a4-0c97db44d3db" targetElement="#9b0a72a9-7761-448f-bb2d-545a7031e336"
+                sourceElement="#eb15fd26-936d-49b3-ba8b-8b36df3387c7"/>
+          </ownedFunctionalExchanges>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="2d53deb0-6464-4e04-832f-5710ea251f4d" name="Send power" target="#445a92cb-441f-4d32-b960-5625f2974fa2"
+              source="#ef519111-bf66-4574-a0ed-f6d2d5cdbe4c">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="a00a565e-1f46-437f-ae57-0c8e58838777" targetElement="#adee61f1-e385-41df-8211-8dceac3d8ce4"
+                sourceElement="#2d53deb0-6464-4e04-832f-5710ea251f4d"/>
+          </ownedFunctionalExchanges>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="e7845e5b-a784-46cb-b66f-7182dcb63b99" name="Send Power" target="#e8b78104-0eac-4817-8f1d-262d9a22a5cb"
+              source="#c970123f-1160-4d00-80f0-8ef06494e836">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="9f93a59d-c2a6-41ff-8280-6580d48c0925" targetElement="#ccf2f34e-e64c-4df7-bd22-4db93f004c74"
+                sourceElement="#e7845e5b-a784-46cb-b66f-7182dcb63b99"/>
+          </ownedFunctionalExchanges>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="fb41bdc6-8b6f-4ae7-ac8c-2ac987d1576c" name="Send Power" target="#5400a7bb-ae71-4b0e-9e2a-f113f43be3c8"
+              source="#8ec08b0f-be20-42b3-9099-c6131af77dad">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="f8d6bc1e-1677-4de2-b6b1-5df0248734c0" targetElement="#dcab757e-976a-4080-a9b5-110a21eebee4"
+                sourceElement="#fb41bdc6-8b6f-4ae7-ac8c-2ac987d1576c"/>
+          </ownedFunctionalExchanges>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="1d4608f7-7efc-4b59-9a8d-3b88161664c4" name="Send Power" target="#df86d47e-065b-4908-ad9e-8ebe0e1cc20e"
+              source="#ea40cb7e-a905-4920-8519-29ac7f98af23">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="3eb37fc7-2701-4404-b1c0-ec7bde1d2e91" targetElement="#027d2e1e-5dd0-4090-98a6-6844ae8a352a"
+                sourceElement="#1d4608f7-7efc-4b59-9a8d-3b88161664c4"/>
+          </ownedFunctionalExchanges>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="d23fc178-93d4-4840-a153-737ae7725815" name="Send Power" target="#7cf98acc-1818-4d9b-a5aa-33daa25eb1af"
+              source="#f77cd5a0-fa3a-40c4-911b-d989e39d31fa">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="009418db-7f56-4499-b3bf-03030c335f9c" targetElement="#292714f7-5205-4231-8e7c-54d4fa38c6f1"
+                sourceElement="#d23fc178-93d4-4840-a153-737ae7725815"/>
+          </ownedFunctionalExchanges>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="63a366ca-610b-4b73-be78-29dfa8344e5b" name="Send Power" target="#5fd80d61-e576-432d-879e-28ee237cfbc7"
+              source="#5a1e9e67-35a0-44c2-8262-960b02aada82">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="515b7953-25b5-4e44-850d-f92dc243346c" targetElement="#fdd9ba41-1790-43bd-8e6f-881ddb246c0b"
+                sourceElement="#63a366ca-610b-4b73-be78-29dfa8344e5b"/>
+          </ownedFunctionalExchanges>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="83bde829-3194-417e-9c53-0f7afb519cdc" name="Send Power" target="#991a6838-ef46-40c1-b300-1f8482e83351"
+              source="#c430c8e7-edcf-40c7-87e1-986ffd27848a">
+            <ownedFunctionalExchangeRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchangeRealization"
+                id="ebf2321b-971f-4d5b-b6a6-12ed447793a5" targetElement="#f06520f6-130c-4953-a1e0-afc0910496e4"
+                sourceElement="#83bde829-3194-417e-9c53-0f7afb519cdc"/>
+          </ownedFunctionalExchanges>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="78077da4-5fd1-4f67-97f1-0eb83101241c" name="Startup" target="#6cc40e80-a0b2-47cd-93a2-2bcd9e2a35b4"
               source="#a1db5734-bc5c-45c7-b773-ed0597f64351"/>
           <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
               id="5bdc9506-6243-47aa-b335-4d01def3d984" name="Cutover to backup power"
               target="#a4ce5410-12d6-4f7a-bff0-ef847e188cbc" source="#52dae687-9051-4380-b164-5ac7e3df3bc5"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="f7eb03d9-34fb-402f-a6ab-a7acf587093c" name="Transfer stored power"
+              target="#bc2a9cf9-6330-4af4-a42d-bc60454ac683" source="#9323f525-b4db-4f1d-91e5-8f2dfba348eb"/>
+          <ownedFunctionalExchanges xsi:type="org.polarsys.capella.core.data.fa:FunctionalExchange"
+              id="ea5bda1b-0c85-4d9f-a57c-9d90323dada6" name="Cutover to stored backup"
+              target="#9f6220fb-22c9-4054-9686-f06f90d73121" source="#e45c9596-6fcc-469b-bd79-eca136bc7913"/>
         </ownedLogicalFunctions>
       </ownedFunctionPkg>
       <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
@@ -8618,6 +8849,9 @@
               <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
                   id="7cb2c86d-0cd7-4cdc-b9bc-4fd8b7fc32a1" targetElement="#e426ab86-d5e8-448e-af15-275e883bce97"
                   sourceElement="#7fd470a3-862f-49c9-afe6-52fdca28be37"/>
+              <ownedFunctionalAllocation xsi:type="org.polarsys.capella.core.data.fa:ComponentFunctionalAllocation"
+                  id="918b41a2-99f2-489f-88da-30282aab6d79" targetElement="#60961707-748b-43e9-8b3c-a5b73a8b46b7"
+                  sourceElement="#7fd470a3-862f-49c9-afe6-52fdca28be37"/>
               <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
                   id="d9267a9e-6671-4588-a111-31372c762d15" name="CP 1" orientation="OUT"
                   kind="FLOW">
@@ -8634,11 +8868,7 @@
               </ownedFeatures>
               <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
                   id="63bb88b4-26bf-405a-9090-b513c64fad90" name="CP 3" orientation="OUT"
-                  kind="FLOW">
-                <ownedPortAllocations xsi:type="org.polarsys.capella.core.data.information:PortAllocation"
-                    id="6bd50c64-57da-4b46-83cd-a764e342e764" targetElement="#40b55687-32c6-46a3-acf5-dfbfa6406929"
-                    sourceElement="#63bb88b4-26bf-405a-9090-b513c64fad90"/>
-              </ownedFeatures>
+                  kind="FLOW"/>
             </ownedLogicalComponents>
             <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
                 id="af4629a7-658a-4f6b-98d1-b32e4d1ed3fe" name="Power Control Equipment">
